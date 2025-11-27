@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.indexContainer {
+  min-width: 2rem;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  background-color: #e3e3e3;
+}
+
+.messageContainer {
+  .title {
+    padding: 0.125rem 0;
+  }
+
+  .body {
+    padding: 0.125rem 0;
+    color: #828282;
+  }
+}

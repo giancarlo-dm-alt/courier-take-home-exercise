@@ -1,0 +1,45 @@
+{
+  "name": "@courier/courier-take-home-playground",
+  "description": "Playground for exploring the packages",
+  "author": "Giancarlo Dalle Mole",
+  "private": true,
+  "license": "UNLICENSED",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./dist/playground.umd.cjs",
+  "module": "./dist/playground.js",
+  "exports": {
+    ".": {
+      "import": "./dist/playground.js",
+      "require": "./dist/playground.umd.cjs"
+    }
+  },
+  "scripts": {
+    "dev": "vite --port 4200",
+    "build": "vite build --config vite.build.config.ts",
+    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "@courier/courier-take-home-lib-web": "workspace:^",
+    "@courier/courier-take-home-lib-react": "workspace:^",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@typescript-eslint/eslint-plugin": "8.48.0",
+    "@typescript-eslint/parser": "8.48.0",
+    "@vitejs/plugin-react-swc": "4.2.2",
+    "eslint": "9.39.1",
+    "eslint-plugin-react-hooks": "7.0.1",
+    "eslint-plugin-react-refresh": "0.4.24",
+    "sass": "1.94.2",
+    "typescript": "5.9.3",
+    "vite": "7.2.4",
+    "vite-plugin-checker": "0.11.0",
+    "vite-plugin-dts": "4.5.4",
+    "vite-plugin-eslint": "1.8.1"
+  }
+}

@@ -1,0 +1,49 @@
+{
+	"name": "@courier/courier-take-home-lib-react",
+	"description": "Courier Take Home React Package (React Wrapped Web Component)",
+	"author": "Giancarlo Dalle Mole",
+	"private": true,
+	"license": "UNLICENSED",
+	"version": "0.0.1",
+	"type": "module",
+	"main": "./dist/index.umd.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.umd.cjs"
+		},
+		"./index.css": "./dist/index.css"
+	},
+	"scripts": {
+		"build": "tsc && vite build",
+		"build:dev": "vite build --watch",
+		"build:production": "vite --config vite.build.config.ts build",
+		"lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+	},
+	"dependencies": {
+		"@courier/courier-take-home-lib-web": "workspace:^"
+	},
+	"peerDependencies": {
+		"react": "19.2.0",
+		"react-dom": "19.2.0"
+	},
+	"devDependencies": {
+		"@types/node": "22.19.1",
+		"@types/react": "19.2.7",
+		"@types/react-dom": "19.2.3",
+		"@typescript-eslint/eslint-plugin": "8.48.0",
+		"@typescript-eslint/parser": "8.48.0",
+		"@vitejs/plugin-react-swc": "4.2.2",
+		"eslint": "9.39.1",
+		"eslint-plugin-react-hooks": "7.0.1",
+		"eslint-plugin-react-refresh": "0.4.24",
+		"typescript": "5.9.3",
+		"vite": "7.2.4",
+		"vite-plugin-checker": "0.11.0",
+		"vite-plugin-dts": "4.5.4",
+		"vite-plugin-eslint": "1.8.1"
+	}
+}
